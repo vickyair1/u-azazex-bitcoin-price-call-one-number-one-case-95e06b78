@@ -25,22 +25,30 @@ STATED_HOUR = "21:00 WIB (14:00 UTC)"
 def build_entry_text() -> str:
     """Return the forecast line.
 
-    Reasoning behind the number: the 4 Dec sell-off bottomed at
-    $50,819 against a $59,618 recovery high; the midpoint of that
-    range is $55,218.5, rounded down to the $55,218 call, which
-    also sits just below the $55,500 first resistance cap.
+    Reasoning behind the number (evidence as of 4 Dec 2026,
+    ~16:10 UTC): Thursday 3 Dec was a capitulation bar on
+    Binance (open $58,935, low $50,855, close $52,853). On
+    Friday 4 Dec price swept that low to $50,100 on 43% of
+    Thursday's low-hour volume and reclaimed it, with the
+    12:00 UTC 4-hour close at $52,524 above the anchored
+    VWAP from the low at $52,236. November payrolls then
+    printed -6k against +86k consensus, trimming 2027 hike
+    bets. The sweep-and-reclaim path points back to
+    Thursday's close, $52,853, which is also the realized
+    price zone (~$52,800); the call rounds that anchor to
+    $52,850. One number, no cap hedge.
     """
-    low = 50_819
-    high = 59_618
-    call_price = (low + high) // 2  # 55218
+    thursday_close = 52_853
+    call_price = round(thursday_close, -1)  # 52850
 
     sentences = [
         f"BTC ${call_price:,}, 21:00 WIB (14:00 UTC) 5 Dec 2026.",
-        "$50,819 flush (-12%, $2.64B liquidated, $4.18B ETF outflows) "
-        "spent sellers; shorts cover on thin Saturday book as 90k NFP "
-        "vs 165k trims 9 Dec Fed hike odds.",
-        f"Halfway to $59,618: ${call_price:,}, cap $55,500.",
-        "Hot NFP or $50k close voids it.",
+        "Fri swept $50,855 low to $50,100 on 43% vol and "
+        "reclaimed, 4h close $52,524 over VWAP $52,236.",
+        "Payrolls fell 6k vs +86k, trimming 2027 hike bets; "
+        "shorts cover on thin Saturday trade to Thursday's "
+        "$52,853 close.",
+        "$50k close voids it.",
     ]
     return " ".join(sentences)
 

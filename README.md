@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty [Bitcoin Price Call: One Number, One Case](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78): one BTC/USD price for 21:00 WIB (14:00 UTC) on 5 December 2026, plus the case for it, in at most 280 characters.
 
-> BTC $55,218, 21:00 WIB (14:00 UTC) 5 Dec 2026. $50,819 flush (-12%, $2.64B liquidated, $4.18B ETF outflows) spent sellers; shorts cover on thin Saturday book as 90k NFP vs 165k trims 9 Dec Fed hike odds. Halfway to $59,618: $55,218, cap $55,500. Hot NFP or $50k close voids it.
+> BTC $52,850, 21:00 WIB (14:00 UTC) 5 Dec 2026. Fri swept $50,855 low to $50,100 on 43% vol and reclaimed, 4h close $52,524 over VWAP $52,236. Payrolls fell 6k vs +86k, trimming 2027 hike bets; shorts cover on thin Saturday trade to Thursday's $52,853 close. $50k close voids it.
 
-277 characters. The number is the halfway retrace of the 4 December flush range ($50,818.9-$59,618.1): (50819 + 59618) / 2 = 55218.5, capped by the $55,500 first-recovery resistance.
+278 characters. The number is Thursday 3 December's capitulation-bar close ($52,853 on Binance, $52,761 Yahoo BTC-USD), rounded to $52,850: Friday swept Thursday's $50,855 low to $50,100 on 43% volume and reclaimed it (12:00 UTC 4-hour close $52,524, above the $52,236 anchored VWAP from the low), and November payrolls printed -6k against +86k consensus, trimming 2027 hike bets into thin Saturday trade. One number, no cap hedge; a $50k close voids the call.
 
 ## Run it
 
